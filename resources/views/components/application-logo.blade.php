@@ -1,0 +1,1 @@
+<img src="images/Logo-SMK.png" class="{{ $class }} h-fit" alt="">
